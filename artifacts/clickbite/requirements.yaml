@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For smooth reveal animations and scanning effects"
+  "lucide-react": "For tech and status icons"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind classes"
+  "date-fns": "For formatting timestamps in the history section"
+
+images:
+  - path: "artifacts/clickbite/public/images/bg-mesh.png"
+    description: "Dark high-tech futuristic abstract mesh background with subtle deep red and dark purple glowing grid lines, very moody and cyberpunk"
+    aspect_ratio: "16:9"
+  - path: "artifacts/clickbite/public/images/logo-icon.png"
+    description: "Minimalist futuristic eye or radar icon in glowing neon red and orange on a transparent or pure black background"
+    aspect_ratio: "1:1"
+
+notes:
+  - The API exposes POST /api/analyze which expects { youtubeUrl: string } and returns an AnalysisResult.
+  - The API exposes GET /api/history which returns AnalysisResult[].
+  - Dark mode is the default and only mode for this cyberpunk/tech aesthetic.
